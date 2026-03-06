@@ -184,7 +184,7 @@ Este projeto demonstra na prática:
 
 Projeto desenvolvido por:
 
-**Leandro Mogador ++ 🚀**
+**Leandro Filipy ++ 🚀**
 
 ---
 
